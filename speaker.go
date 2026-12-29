@@ -7,4 +7,4 @@ package ev3
 import "github.com/ev3go/ev3dev"
 
 // Speaker is a handle to the ev3 speaker. It must be initialized before use.
-var Speaker = ev3dev.NewSpeaker("/dev/input/by-path/platform-snd-legoev3-event")
+var Speaker = ev3dev.NewSpeaker("/dev/input/by-path/platform-sound-event")
